@@ -1,0 +1,74 @@
+body {
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle, #ff5f6d, #ffc371);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.container {
+    text-align: center;
+    color: white;
+    z-index: 10;
+}
+
+h1 {
+    font-size: 42px;
+}
+
+.buttons {
+    margin-top: 30px;
+}
+
+button {
+    padding: 15px 35px;
+    font-size: 20px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+#yes {
+    background-color: #00c853;
+    color: white;
+}
+
+#no {
+    background-color: #ff1744;
+    color: white;
+    position: absolute;
+}
+
+#message {
+    margin-top: 30px;
+    font-size: 35px;
+    animation: pop 1s infinite alternate;
+}
+
+/* Heart animation */
+.heart {
+    position: absolute;
+    color: red;
+    font-size: 24px;
+    animation: fall 5s linear infinite;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(-10vh);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(110vh);
+        opacity: 0;
+    }
+}
+
+@keyframes pop {
+    from { transform: scale(1); }
+    to { transform: scale(1.2); }
+}
